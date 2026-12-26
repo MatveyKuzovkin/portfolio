@@ -2,10 +2,10 @@
 
 Beginner Developer | Python & SQL
 
-Python · SQL · Git · GitHub
+Python · SQL · SQLite · Git · GitHub
 
 ## About
-I am learning to code. This portfolio shows my first projects and my progress.
+I am learning to code. This portfolio shows my projects and my progress.
 
 ## Portfolio
 
@@ -13,6 +13,7 @@ I am learning to code. This portfolio shows my first projects and my progress.
 |---|---|---|
 | [01 — Guess the Number](01-guess-number) | Python basics | loops, conditions, random, input |
 | [02 — Book Library](02-book-library) | SQL basics | tables, INSERT, SELECT, WHERE |
+| [03 — Swim Project](https://github.com/Calmoon-sys/my-swim-project) | Python + SQL | SQLite, JOIN, Excel |
 
 ## How I Solve Problems
 ```
@@ -28,8 +29,8 @@ Understand the task
 ```
 
 ## Learning Goals
-- Write bigger programs in Python
-- Use SQL databases from Python
+- Improve my Swim Project
+- Make my own game
 - Get confident with Git
 
 ## Status
